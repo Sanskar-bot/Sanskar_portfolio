@@ -23,9 +23,19 @@ const projectThemes: Record<
     glowColor: 'bg-blue-400/[0.08]', accentColor: '#5b8def',
     badgeBorder: 'border-white/10', badgeBg: 'bg-white/[0.04]',
   },
-  'PassGuard & VaultZero': {
+  Gatepass: {
+    bgGradient: 'from-[#3a1f0a]/35 via-[#141414] to-[#101010]',
+    glowColor: 'bg-orange-400/[0.08]', accentColor: '#ff7a18',
+    badgeBorder: 'border-white/10', badgeBg: 'bg-white/[0.04]',
+  },
+  PassGuard: {
     bgGradient: 'from-[#3a2a0c]/35 via-[#141414] to-[#101010]',
     glowColor: 'bg-amber-400/[0.08]', accentColor: '#d29a3a',
+    badgeBorder: 'border-white/10', badgeBg: 'bg-white/[0.04]',
+  },
+  VaultZero: {
+    bgGradient: 'from-[#2a1a3a]/35 via-[#141414] to-[#101010]',
+    glowColor: 'bg-purple-400/[0.08]', accentColor: '#a070d0',
     badgeBorder: 'border-white/10', badgeBg: 'bg-white/[0.04]',
   },
   PhishingCheck4U: {

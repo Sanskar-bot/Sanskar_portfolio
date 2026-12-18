@@ -1,25 +1,28 @@
 // ─── Central portfolio data for Sanskar Phougat ───
 // Edit this file to update content across the entire site.
+// Last updated: 19 Dec 2026.
 
 // ────────────────────────────── Profile ──────────────────────────────
 
 export const profile = {
   name: 'Sanskar Phougat',
   handle: '@sanskarphougat',
-  role: 'Software Engineer — Backend & Secure Systems',
+  role: 'Software Engineer — Backend, Security & AI',
   tagline: "I build things that work, then make sure they can't be broken.",
   location: 'Noida, India',
   available: true,
   status: 'Open to SDE roles (graduating 2027)',
-  bio: "I'm a final-year Electronics and Communication Engineering student at JIIT Noida who prefers building software to reading about it. I work mostly on backend systems, with a strong interest in security: I design APIs, databases and deployment pipelines, and I treat encryption, access control and testing as part of the design from day one. My main project, MedVault, is a zero-trust medical records platform where the server only ever stores ciphertext. I also build browser extensions, run a public daily learning log, and teach workshops on cryptography, Python/Git and networking at my college. I'm looking for an SDE role where I can keep building reliable, secure software.",
+  bio: "I'm a final-year Electronics and Communication Engineering student at JIIT Noida who prefers building software to reading about it. I work mostly on backend systems with a strong security focus: I design APIs, databases and deployment pipelines, and I treat encryption, access control and testing as part of the design from day one. My latest project, Gatepass, is a live event-ticket booking system (FastAPI, PostgreSQL, React) built test-first, where a 20-thread test exposed a race that oversold seats and a single conditional UPDATE fixed it. MedVault, my zero-trust medical records platform, stores only ciphertext and turns Hindi/English doctor dictation into grounded draft notes. I'm a Claude Certified Developer (Foundations), I keep a public daily learning log, and I teach cryptography, Python/Git and networking workshops at my college. I'm looking for an SDE role where I can keep building reliable, secure software.",
   resumeFilename: 'Sanskar_Phougat.pdf',
+  email: 'sanskarphougat34@gmail.com',
   links: {
     github: 'https://github.com/Sanskar-bot',
     linkedin: 'https://www.linkedin.com/in/sanskar-phougat',
     tryhackme: 'https://tryhackme.com/p/Sanskar2003',
-    leetcode: 'https://leetcode.com/u/Sanskar_phougat/',
+    leetcode: 'https://leetcode.com/u/Sanskar_Phougat/',
     resume: '/Sanskar_Phougat.pdf',
     email: 'https://mail.google.com/mail/?view=cm&fs=1&to=sanskarphougat34@gmail.com',
+    credly: 'https://www.credly.com/badges/2ff97e1c-e017-44cf-bd28-08f6d64c0b6d',
   },
 };
 
@@ -61,13 +64,13 @@ export const experience: ExperienceItem[] = [
   {
     title: 'Research Intern',
     org: 'CyberPeace Foundation (Research Wing), New Delhi',
-    date: '2026',
+    date: 'May 2026 – Jul 2026',
     bullets: [
-      'Wrote cybersecurity research and awareness material: a fundamentals presentation (NIST, ISO/IEC 27001, CERT-In frameworks), a case study of the 2022 AIIMS Delhi ransomware attack, and a presentation on the OSI model and network protocols.',
-      'Researched the growing threat to medical data, which shaped the design of MedVault.',
-      'Built a password strength analyzer browser extension (PassGuard) and an AI news fact-checking extension (Clarifact).',
-      'Designed, secured and deployed MedVault, a zero-trust medical records platform, working with the Research Wing mentor.',
-      'Documented my learning daily in a public GitHub log (Daily-Learnings).',
+      'Wrote cybersecurity research and awareness material: a fundamentals presentation (NIST, ISO/IEC 27001, CERT-In frameworks), a case study of the 2022 AIIMS Delhi ransomware attack, and a presentation on the OSI model and network protocols, written for non-technical readers.',
+      'Shipped two browser tools end to end: PassGuard, an offline password-strength analyzer (live on Vercel), and Clarifact, an AI fact-checking extension (live on Render).',
+      'Built the E2E Encryption Attack Lab as an assignment: a three-act man-in-the-middle demo showing why encryption without key verification is not enough.',
+      'Researched the growing threat to medical data; the findings shaped the design of MedVault.',
+      'Reported progress to mentors weekly and monthly, and documented my learning daily in a public GitHub log (Daily-Learnings).',
     ],
   },
 ];
@@ -96,7 +99,15 @@ export const journey: JourneyItem[] = [
     org: 'JIIT Noida',
     date: 'Aug 2023 – Present',
     description:
-      'Took on technical leadership responsibilities at the AI Tronics Society. Organised workshops, taught Applied Cryptography, Python/Git, and networking sessions, and helped build a collaborative environment around technology and innovation.',
+      'Took on technical leadership at the AI Tronics Society: teaching Python, Git and DSA workshops to 100+ students, running a 2-day Applied Cryptography workshop and three networking workshops, and mentoring peer projects.',
+    placeholder: false,
+  },
+  {
+    title: 'Joined MCR — Robotics Hub',
+    org: 'Microcontroller Based Systems & Robotics Hub, JIIT Noida',
+    date: 'Jul 2024',
+    description:
+      'Joined MCR as a Technical Volunteer, working with the club that brings microcontrollers and robotics to students on campus.',
     placeholder: false,
   },
   {
@@ -104,15 +115,31 @@ export const journey: JourneyItem[] = [
     org: 'Self-directed Learning',
     date: '2024 – 2025',
     description:
-      'My interest expanded towards cybersecurity, networking, cryptography, and secure system design. Started exploring how vulnerabilities emerge, how systems are attacked, and how security can be integrated into software architecture from the ground up.',
+      'My interest expanded towards cybersecurity, networking, cryptography, and secure system design. Reached the top 15% on TryHackMe, earned the Google Cybersecurity Certificate, and started building MedVault and PhishingCheck4U.',
     placeholder: false,
   },
   {
-    title: 'Software Engineering Internship',
-    org: 'CyberPeace Foundation (Research Wing), New Delhi',
-    date: '2026',
+    title: 'Treasurer — MCR',
+    org: 'Microcontroller Based Systems & Robotics Hub, JIIT Noida',
+    date: 'Jun 2025 – May 2026',
     description:
-      'Gained practical industry exposure working with real-world development workflows. Collaborated on cybersecurity research, built production tools, and strengthened my understanding of secure software engineering practices.',
+      'Moved up from volunteer to Treasurer of MCR, handling the club’s finances for a full year.',
+    placeholder: false,
+  },
+  {
+    title: 'Research Intern — CyberPeace Foundation',
+    org: 'CyberPeace Foundation (Research Wing), New Delhi',
+    date: 'May 2026 – Jul 2026',
+    description:
+      'Wrote cybersecurity research for non-technical readers and shipped two live browser tools, PassGuard and Clarifact, plus the E2E Encryption Attack Lab.',
+    placeholder: false,
+  },
+  {
+    title: 'Claude Certified Developer & Gatepass',
+    org: 'Anthropic · Incubyte TDD Kata',
+    date: 'Dec 2026',
+    description:
+      'Earned the Claude Certified Developer – Foundations certification from Anthropic, then shipped Gatepass: a live, test-first event-ticket booking system with 149 backend tests at 99% coverage.',
     placeholder: false,
   },
   {
@@ -120,12 +147,12 @@ export const journey: JourneyItem[] = [
     org: 'Current Focus',
     date: '2026 – Present',
     description:
-      'Continuing to develop backend engineering skills, deepen my understanding of security, explore AI-powered applications, and build reliable software systems while preparing for software engineering opportunities.',
+      'Deepening backend and security engineering, building AI-powered applications with strong grounding and evaluation habits, and preparing for software engineering roles.',
     placeholder: false,
   },
 ];
 
-// ────────────────────────────── Tech Stack (3 tiers) ──────────────────────────────
+// ────────────────────────────── Tech Stack ──────────────────────────────
 
 export type TechItem = {
   name: string;
@@ -145,75 +172,86 @@ export const techCategories: TechCategory[] = [
     index: '#01',
     label: 'Languages',
     items: [
-      { name: 'Python', blurb: 'Backend, scripting, automation, security tooling', metric: null, metricLabel: null },
-      { name: 'Java', blurb: 'Spring Boot APIs, OOP, data structures', metric: null, metricLabel: null },
-      { name: 'JavaScript', blurb: 'Full-stack web development, Node.js', metric: null, metricLabel: null },
-      { name: 'TypeScript', blurb: 'Type-safe frontend and backend', metric: null, metricLabel: null },
-      { name: 'SQL', blurb: 'Schema design, indexing, query optimisation', metric: null, metricLabel: null },
+      { name: 'Python', blurb: 'Backend APIs, security tooling, automation', metric: null, metricLabel: null },
+      { name: 'SQL', blurb: 'Schema design, indexing, query-plan tuning', metric: null, metricLabel: null },
+      { name: 'TypeScript', blurb: 'React frontends, Node backends, crypto core', metric: null, metricLabel: null },
+      { name: 'JavaScript', blurb: 'Browser extensions, Node.js, Express', metric: null, metricLabel: null },
+      { name: 'Java', blurb: 'Spring Boot APIs, OOP, Kafka', metric: null, metricLabel: null },
+      { name: 'C / C++', blurb: 'DSA, competitive programming, embedded coursework', metric: null, metricLabel: null },
     ],
   },
   {
     index: '#02',
     label: 'Backend & Frameworks',
     items: [
-      { name: 'Flask', blurb: 'Python REST APIs, MedVault backend', metric: null, metricLabel: null },
+      { name: 'FastAPI', blurb: 'Gatepass and PhishingCheck4U APIs', metric: null, metricLabel: null },
+      { name: 'Flask', blurb: 'MedVault backend, SecureStream', metric: null, metricLabel: null },
+      { name: 'SQLAlchemy & Alembic', blurb: 'Repositories and migrations (Gatepass)', metric: null, metricLabel: null },
+      { name: 'Node.js / Express', blurb: 'Clarifact and VaultZero backends', metric: null, metricLabel: null },
       { name: 'Spring Boot', blurb: 'Java REST APIs, modular service layers', metric: null, metricLabel: null },
-      { name: 'Node.js / Express', blurb: 'Server-side JS, Clarifact backend', metric: null, metricLabel: null },
-      { name: 'React', blurb: 'Component-based UI development', metric: null, metricLabel: null },
-      { name: 'Next.js', blurb: 'Full-stack React framework', metric: null, metricLabel: null },
-      { name: 'Tailwind CSS', blurb: 'Utility-first styling', metric: null, metricLabel: null },
+      { name: 'React', blurb: 'Gatepass frontend, this portfolio', metric: null, metricLabel: null },
+      { name: 'Next.js & Tailwind CSS', blurb: 'This portfolio, with Framer Motion', metric: null, metricLabel: null },
+      { name: 'Chrome Extensions (MV3)', blurb: 'PassGuard and Clarifact', metric: null, metricLabel: null },
     ],
   },
   {
     index: '#03',
     label: 'Databases & DevOps',
     items: [
-      { name: 'PostgreSQL', blurb: 'Primary relational DB, indexing, connection pooling', metric: null, metricLabel: null },
-      { name: 'MongoDB', blurb: 'Document store for flexible schemas', metric: null, metricLabel: null },
-      { name: 'MySQL', blurb: 'Schema design and query optimisation', metric: null, metricLabel: null },
+      { name: 'PostgreSQL', blurb: 'Primary DB: indexing, pooling, conditional updates', metric: null, metricLabel: null },
+      { name: 'Prisma & GraphQL', blurb: 'VaultZero data layer and API', metric: null, metricLabel: null },
+      { name: 'MongoDB / MySQL', blurb: 'Document and relational stores', metric: null, metricLabel: null },
       { name: 'Docker', blurb: 'Containerised deployments', metric: null, metricLabel: null },
-      { name: 'Git & GitHub', blurb: 'Version control, code review, collaboration', metric: null, metricLabel: null },
-      { name: 'GitHub Actions', blurb: 'CI/CD pipelines, automated testing', metric: null, metricLabel: null },
-      { name: 'AWS', blurb: 'EC2, Route 53, Bedrock', metric: null, metricLabel: null },
+      { name: 'GitHub Actions', blurb: 'CI/CD on every push: lint, tests, builds', metric: null, metricLabel: null },
+      { name: 'AWS', blurb: 'EC2 deployment, Bedrock for LLM calls', metric: null, metricLabel: null },
+      { name: 'Vercel · Render · Neon', blurb: 'Live hosting for Gatepass, PassGuard, Clarifact', metric: null, metricLabel: null },
+      { name: 'Git & GitHub', blurb: 'Version control, pull requests, open source', metric: null, metricLabel: null },
     ],
   },
   {
     index: '#04',
     label: 'Security & Testing',
     items: [
-      { name: 'Applied Cryptography', blurb: 'RSA, AES-GCM, Argon2id — shipped in production', metric: null, metricLabel: null },
-      { name: 'Secure Coding', blurb: 'Access control, input validation, vulnerability remediation', metric: null, metricLabel: null },
-      { name: 'pytest', blurb: 'Unit and integration tests, systematic debugging', metric: null, metricLabel: null },
-      { name: 'Wireshark', blurb: 'Network traffic analysis', metric: null, metricLabel: null },
-      { name: 'Burp Suite', blurb: 'Web vulnerability analysis', metric: null, metricLabel: null },
-      { name: 'mitmproxy', blurb: 'Man-in-the-middle interception and testing', metric: null, metricLabel: null },
-      { name: 'Linux (Kali) & Bash', blurb: 'System administration, scripting, pen-testing', metric: null, metricLabel: null },
+      { name: 'Applied Cryptography', blurb: 'RSA, AES-GCM, Argon2id, PBKDF2, TLS', metric: null, metricLabel: null },
+      { name: 'Secure Coding', blurb: 'Access control, IDOR fixes, input validation, OWASP Top 10', metric: null, metricLabel: null },
+      { name: 'pytest', blurb: '149 tests on Gatepass, 200+ on MedVault', metric: null, metricLabel: null },
+      { name: 'Vitest', blurb: '39 frontend tests on Gatepass', metric: null, metricLabel: null },
+      { name: 'Email Threat Analysis', blurb: 'SPF, DKIM, DMARC, OSINT lookups', metric: null, metricLabel: null },
+      { name: 'Wireshark · Burp Suite · mitmproxy', blurb: 'Traffic analysis and interception', metric: null, metricLabel: null },
+      { name: 'Linux & Bash', blurb: 'Day-to-day tooling and scripting', metric: null, metricLabel: null },
     ],
   },
   {
     index: '#05',
-    label: 'Working Knowledge',
+    label: 'AI & LLMs',
     items: [
-      { name: 'C / C++', blurb: 'Systems programming, algorithms', metric: null, metricLabel: null },
-      { name: 'GraphQL', blurb: 'API layer on top of REST (VaultZero)', metric: null, metricLabel: null },
-      { name: 'FastAPI', blurb: 'High-performance Python APIs (PhishingCheck4U)', metric: null, metricLabel: null },
-      { name: 'Apache Kafka', blurb: 'Real-time data pipelines (project level)', metric: null, metricLabel: null },
-      { name: 'TensorFlow & OpenCV', blurb: 'Image classification (one project)', metric: null, metricLabel: null },
-      { name: 'LLM Integration', blurb: 'Prompt iteration, model integration (Clarifact)', metric: null, metricLabel: null },
-      { name: 'TCP/IP & Packet Tracer', blurb: 'Networking fundamentals, Cisco labs', metric: null, metricLabel: null },
-      { name: 'OWASP Top 10', blurb: 'Web application security risks', metric: null, metricLabel: null },
+      { name: 'Prompt Engineering', blurb: 'Temperature 0, JSON-only output, tested on 1,000+ cases', metric: null, metricLabel: null },
+      { name: 'Grounding Checks', blurb: 'Drop any LLM value not found in the source text', metric: null, metricLabel: null },
+      { name: 'LLM Integration', blurb: 'AWS Bedrock (Clarifact), Ollama local LLM (MedVault)', metric: null, metricLabel: null },
+      { name: 'Speech-to-Text', blurb: 'Faster-Whisper, Hindi/English dictation', metric: null, metricLabel: null },
+      { name: 'Claude Code', blurb: 'Daily driver for agentic, test-first development', metric: null, metricLabel: null },
     ],
   },
   {
     index: '#06',
-    label: 'Familiar / Learning',
+    label: 'Claude Platform (Certified)',
     items: [
-      { name: 'AWS S3 / RDS / Lambda', blurb: 'Cloud storage, managed DB, serverless', metric: null, metricLabel: null },
-      { name: 'RAG & LangChain', blurb: 'Concepts only — not shipped', metric: null, metricLabel: null },
-      { name: 'Angular', blurb: 'Tutorial level', metric: null, metricLabel: null },
-      { name: 'Kotlin / Swift / Flutter', blurb: 'Tutorial level', metric: null, metricLabel: null },
-      { name: 'Pandas & PySpark', blurb: 'Studied, not shipped', metric: null, metricLabel: null },
+      { name: 'Claude API', blurb: 'Messages API, streaming, tool use, prompt caching, Batches', metric: null, metricLabel: null },
+      { name: 'Model Context Protocol', blurb: 'Tools, resources, prompts, transports', metric: null, metricLabel: null },
+      { name: 'Agents & Workflows', blurb: 'Tool-use loops, subagents, Agent SDK, hooks', metric: null, metricLabel: null },
+      { name: 'Context Engineering', blurb: 'Structured output, validation, compaction', metric: null, metricLabel: null },
+      { name: 'AI Security', blurb: 'Prompt injection defense, least privilege, secrets', metric: null, metricLabel: null },
+    ],
+  },
+  {
+    index: '#07',
+    label: 'Familiar / Coursework',
+    items: [
+      { name: 'Apache Kafka', blurb: 'Producers and consumers (project level)', metric: null, metricLabel: null },
+      { name: 'TensorFlow & OpenCV', blurb: 'Image classification (one project)', metric: null, metricLabel: null },
+      { name: 'TCP/IP & Packet Tracer', blurb: 'Networking fundamentals, Cisco labs', metric: null, metricLabel: null },
       { name: 'Embedded C & Verilog/VHDL', blurb: 'Coursework projects', metric: null, metricLabel: null },
+      { name: 'AWS S3 / RDS / Lambda', blurb: 'Learning', metric: null, metricLabel: null },
     ],
   },
 ];
@@ -231,85 +269,105 @@ export type Project = {
   liveUrl?: string | null;
 };
 
-export const projects: Project[] = [
+const featured: Omit<Project, 'ticketNo'>[] = [
+  {
+    name: 'Gatepass',
+    catchphrase: 'Twenty buyers, five seats, zero oversells.',
+    description:
+      'Event-ticket booking system built test-first for Incubyte’s TDD kata: JWT auth, event search with URL filters, booking and cancelling, and admin event management. A test firing 20 simultaneous bookings at a 5-seat event sold up to 11 tickets; one conditional UPDATE fixed it. Layered design, money as Decimal, 149 pytest tests (99% coverage) + 39 Vitest tests, CI on every push. I planned, designed and directed it; AI coding agents (Claude) wrote most of the code under my written test-first rules.',
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'React', 'TypeScript', 'pytest', 'Vitest', 'GitHub Actions'],
+    screenshot: null,
+    link: 'https://github.com/Sanskar-bot/gatepass',
+    liveUrl: 'https://gatepass-three-pi.vercel.app',
+  },
   {
     name: 'MedVault',
     catchphrase: 'Your health data, your keys, your control.',
     description:
-      'A zero-trust medical records platform with hybrid encryption (AES-256-GCM + RSA-4096 OAEP). Patients hold the keys; doctors get time-limited access only with consent. 25 security issues found and fixed, 40+ automated tests, deployed on AWS with CI/CD.',
-    tags: ['Python', 'Flask', 'PostgreSQL', 'MongoDB', 'Docker', 'AWS', 'pytest'],
-    ticketNo: 'SP-01 / 07',
+      'Zero-trust medical records platform: client-side RSA-4096 + AES-256-GCM so the server only ever stores ciphertext, with consent-based, time-limited doctor access and audit logs. Hindi/English voice dictation (Faster-Whisper + a local LLM) drafts notes, and a grounding check drops anything not in the transcript. 25 security issues fixed (including an IDOR), 200+ pytest tests, query latency cut 42%, deployed on AWS EC2 with Docker and CI/CD.',
+    tags: ['Python', 'Flask', 'PostgreSQL', 'Faster-Whisper', 'Ollama', 'Docker', 'AWS EC2', 'pytest'],
     screenshot: null,
     link: 'https://github.com/Sanskar-bot/medical-data-decentralisation',
     liveUrl: null,
   },
   {
-    name: 'Clarifact',
-    catchphrase: 'Select any text. Get the truth.',
+    name: 'PassGuard',
+    catchphrase: 'Know how fast your password falls, before an attacker does.',
     description:
-      'AI fact-checking Chrome extension. Select text on any webpage and get a verdict (Supported, Inconclusive, or Contradicted) with sources. Backend searches the web, scores sources with NLP, and asks the model. Refined across 1,000+ test cases.',
-    tags: ['Node.js', 'Express', 'Chrome Extension', 'AWS Bedrock', 'Render'],
-    ticketNo: 'SP-02 / 07',
-    screenshot: null,
-    link: 'https://github.com/Sanskar-bot/clarifact',
-    liveUrl: 'https://clarifact-web.onrender.com',
-  },
-  {
-    name: 'PassGuard & VaultZero',
-    catchphrase: 'Zero-knowledge password security, from analysis to vault.',
-    description:
-      'PassGuard: offline-first password strength analyzer as a browser extension with entropy scoring, Diceware passphrase generator, and k-anonymity breach check — main-thread time cut from ~87 ms to <1 ms. VaultZero: zero-knowledge password manager with Argon2id key derivation, AES-256-GCM encryption, BIP-39 recovery, and a 100+ endpoint API.',
-    tags: ['JavaScript', 'TypeScript', 'Node.js', 'Prisma', 'PostgreSQL', 'Argon2id', 'AES-256-GCM'],
-    ticketNo: 'SP-03 / 07',
+      'Fully offline password-strength extension for Chrome, Firefox and Edge: entropy scoring, trie-based wordlist search with leet-speak normalization, keyboard-walk detection, and a personalized attack engine in a Web Worker. Generates context-aware passwords and Diceware passphrases, and checks breaches with HaveIBeenPwned k-anonymity so only a hash prefix leaves the device.',
+    tags: ['JavaScript', 'Manifest V3', 'Web Workers', 'Shadow DOM', 'CSP'],
     screenshot: null,
     link: 'https://github.com/Sanskar-bot/PassGuard',
     liveUrl: 'https://passguard-two.vercel.app',
   },
   {
+    name: 'Clarifact',
+    catchphrase: 'Select any text. Get the truth.',
+    description:
+      'AI fact-checking Chrome extension. Select text on any webpage and get a verdict (Supported, Inconclusive or Contradicted) with sources in a sidebar. The Express backend searches the web, scrapes and scores sources, then asks an LLM on AWS Bedrock. Prompts and outputs refined across 1,000+ test cases.',
+    tags: ['Node.js', 'Express', 'Chrome Extension', 'AWS Bedrock', 'Render'],
+    screenshot: null,
+    link: 'https://github.com/Sanskar-bot/clarifact',
+    liveUrl: 'https://clarifact-web.onrender.com',
+  },
+  {
     name: 'PhishingCheck4U',
     catchphrase: 'Expose the phish before it hooks you.',
     description:
-      'Transparent rule-based email phishing detection over 15 header features (SPF, DKIM, DMARC, Reply-To mismatches), enriched with WHOIS, AbuseIPDB and VirusTotal lookups. ~90% accuracy on 500 samples, false positives cut by 23%.',
+      'Transparent phishing risk-scoring API with 15 rules (SPF, DKIM, DMARC, Reply-To mismatch, spoofed names, risky attachments), enriched with WHOIS, AbuseIPDB and VirusTotal lookups. Every verdict explains why. About 90% accuracy on 500 samples; false positives cut 23%.',
     tags: ['Python', 'FastAPI', 'SQL'],
-    ticketNo: 'SP-04 / 07',
     screenshot: null,
     link: 'https://github.com/Sanskar-bot/PhishingCheck4U',
+    liveUrl: null,
+  },
+  {
+    name: 'VaultZero',
+    catchphrase: 'Zero knowledge. Zero excuses.',
+    description:
+      'Zero-knowledge password manager: a TypeScript crypto core (Argon2id key derivation, AES-256-GCM) shared by the browser-extension and mobile clients, behind a Node/Express/Prisma REST API with a GraphQL layer on top.',
+    tags: ['TypeScript', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'GraphQL', 'Argon2id'],
+    screenshot: null,
+    link: 'https://github.com/Sanskar-bot/VaultZero',
     liveUrl: null,
   },
   {
     name: 'E2E Encryption Attack Lab',
     catchphrase: 'Encryption alone is not enough.',
     description:
-      'Three-act man-in-the-middle demo: plaintext chat, encrypted chat with no key verification, encrypted chat with fingerprint verification. Built as a CyberPeace Foundation assignment.',
+      'Three-act man-in-the-middle demo: an attacker reads an encrypted chat after swapping RSA keys, then loses access once fingerprint verification ends the session. Built as a CyberPeace Foundation assignment.',
     tags: ['Python', 'RSA', 'AES-GCM', 'mitmproxy', 'Wireshark', 'Burp Suite'],
-    ticketNo: 'SP-05 / 07',
     screenshot: null,
     link: 'https://github.com/Sanskar-bot/E2E-Encryption-Attack-Lab',
-    liveUrl: null,
-  },
-  {
-    name: 'TaskFlow',
-    catchphrase: 'Clean REST, secure auth, modular layers.',
-    description:
-      'Scalable REST API for users and tasks with secure authentication and flexible querying, organized into modular service layers.',
-    tags: ['Java', 'Spring Boot', 'PostgreSQL'],
-    ticketNo: 'SP-06 / 07',
-    screenshot: null,
-    link: 'https://github.com/Sanskar-bot/A-Task-Management-REST-API-in-Java',
     liveUrl: null,
   },
   {
     name: 'SecureStream',
     catchphrase: 'Every frame encrypted, every stream verified.',
     description:
-      'Self-hosted camera streaming with AES-128-GCM encryption per frame, PBKDF2-HMAC-SHA256 key derivation (100,000 iterations), served over HTTPS with a live dashboard.',
+      'Self-hosted camera streaming with AES-128-GCM on every frame, PBKDF2-HMAC-SHA256 key derivation (100,000 iterations), served over HTTPS with a live dashboard.',
     tags: ['Python', 'Flask', 'TLS', 'AES-128-GCM'],
-    ticketNo: 'SP-07 / 07',
     screenshot: null,
-    link: 'https://github.com/Sanskar-bot/secure-media-encryption',
+    link: null,
+    liveUrl: null,
+  },
+  {
+    name: 'TaskFlow',
+    catchphrase: 'Clean REST, secure auth, modular layers.',
+    description:
+      'REST API for users and tasks with secure authentication and flexible querying, organized into modular service layers.',
+    tags: ['Java', 'Spring Boot', 'PostgreSQL'],
+    screenshot: null,
+    link: null,
     liveUrl: null,
   },
 ];
+
+const pad = (n: number) => String(n).padStart(2, '0');
+
+export const projects: Project[] = featured.map((p, i) => ({
+  ...p,
+  ticketNo: `SP-${pad(i + 1)} / ${pad(featured.length)}`,
+}));
 
 // ────────────────────────────── Smaller Projects ──────────────────────────────
 
@@ -320,11 +378,11 @@ export type SmallerProject = {
 };
 
 export const smallerProjects: SmallerProject[] = [
-  { title: 'Real-Time Data Pipeline', description: 'Real-time data pipeline with Apache Kafka (Java producers and consumers).', link: null },
+  { title: 'This Portfolio', description: 'Live at sanskar-portfolio-ashy.vercel.app (Next.js, React, TypeScript, Tailwind CSS, Framer Motion).', link: 'https://github.com/Sanskar-bot/Sanskar_portfolio' },
+  { title: 'Real-Time Data Pipeline', description: 'Event-driven data processing with Apache Kafka (Java producers and consumers).', link: null },
   { title: 'Image Classification', description: 'Image classification with TensorFlow and OpenCV (Python).', link: null },
+  { title: 'Embedded Firmware', description: 'Coursework: Embedded C firmware that reads and logs sensor data; a Linux kernel module in C.', link: null },
   { title: 'OOPS', description: 'Learning Python OOP by building small systems (banking, vehicles).', link: 'https://github.com/Sanskar-bot/OOPS' },
-  { title: 'Embedded Firmware', description: 'Embedded C firmware on a microcontroller that reads and logs sensor data; a Linux kernel module in C.', link: null },
-  { title: 'This Portfolio', description: 'This portfolio site (React, Next.js, TypeScript, Tailwind CSS).', link: 'https://github.com/Sanskar-bot/Sanskar_Phougat_Portfolio' },
 ];
 
 // ────────────────────────────── Open Source ──────────────────────────────
@@ -353,8 +411,8 @@ export type LearningItem = {
 
 export const learningInPublic: LearningItem[] = [
   { title: 'Daily-Learnings', description: 'A public daily log of what I study and build, committed regularly.', link: 'https://github.com/Sanskar-bot/Daily-Learnings' },
+  { title: 'LeetCode Progress', description: '107 problems solved (48 Easy, 54 Medium, 5 Hard), tracked automatically.', link: 'https://github.com/Sanskar-bot/Leetcode_Progress' },
   { title: 'NeetCode Submissions', description: 'DSA solutions synced from NeetCode.', link: 'https://github.com/Sanskar-bot/neetcode-submissions' },
-  { title: 'LeetCode Progress', description: 'LeetCode practice tracker.', link: 'https://github.com/Sanskar-bot/Leetcode_Progress' },
   { title: 'Codeforces', description: 'Active competitive programmer.', link: null },
 ];
 
@@ -373,10 +431,18 @@ export const leadership: LeadershipItem[] = [
     org: 'AI Tronics Society, JIIT Noida',
     date: 'Aug 2023 – Present',
     bullets: [
-      'Designed and taught an Applied Cryptography workshop for 40+ students.',
-      'Led Python and Git version-control sessions for 100+ participants.',
-      'Taught three networking workshops of three days each.',
-      'Mentored 8+ peer projects on system design.',
+      'Teach Python, Git and DSA workshops to 100+ students.',
+      'Led a 2-day Applied Cryptography workshop for 40+ students, and three networking workshops.',
+      'Mentor 8+ peer projects on system design.',
+    ],
+  },
+  {
+    title: 'Treasurer',
+    org: 'MCR — Microcontroller Based Systems & Robotics Hub, JIIT Noida',
+    date: 'Jun 2025 – May 2026',
+    bullets: [
+      'Treasurer of the campus microcontroller and robotics club for a year.',
+      'Earlier Technical Volunteer (Jul 2024 – Jun 2025).',
     ],
   },
 ];
@@ -387,14 +453,21 @@ export type CertificationItem = {
   title: string;
   issuer: string;
   detail?: string;
+  link?: string;
 };
 
 export const certifications: CertificationItem[] = [
-  { title: 'Google Cybersecurity Certificate', issuer: 'Google' },
-  { title: 'AWS Certification', issuer: 'Amazon Web Services' },
-  { title: 'Salesforce Certification', issuer: 'Salesforce', detail: 'Trailhead Hiker rank — 3,075+ points' },
-  { title: 'TryHackMe — Top 15% Globally', issuer: 'TryHackMe', detail: '40+ labs and rooms completed (networking, cryptography, Linux, security)' },
+  {
+    title: 'Claude Certified Developer – Foundations (CCDV-F)',
+    issuer: 'Anthropic',
+    detail: 'Issued Dec 2026, valid until Dec 2027. Claude API, agents, MCP, prompt and context engineering, AI security.',
+    link: 'https://www.credly.com/badges/2ff97e1c-e017-44cf-bd28-08f6d64c0b6d',
+  },
+  { title: 'Google Cybersecurity Certificate', issuer: 'Google', detail: '2024' },
+  { title: 'AWS Cloud Practitioner Essentials', issuer: 'Amazon Web Services' },
+  { title: 'Salesforce Trailhead Hiker', issuer: 'Salesforce', detail: '3,075+ Trailhead points' },
+  { title: 'TryHackMe — Top 15% Globally', issuer: 'TryHackMe', detail: '40+ labs and rooms completed (networking, cryptography, Linux, security)', link: 'https://tryhackme.com/p/Sanskar2003' },
+  { title: '107 LeetCode Problems Solved', issuer: 'LeetCode', detail: '48 Easy · 54 Medium · 5 Hard (Nov 2026); active on Codeforces', link: 'https://leetcode.com/u/Sanskar_Phougat/' },
   { title: 'Jr Penetration Tester Path', issuer: 'TryHackMe', detail: 'In progress' },
   { title: 'Web Security Academy', issuer: 'PortSwigger', detail: 'In progress' },
-  { title: 'MedVault Security Architecture', issuer: 'ICNSBT 2026', detail: 'Manuscript submitted' },
 ];

@@ -21,14 +21,14 @@ const dancingScript = Dancing_Script({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://sanskarphougat.dev'),
+  metadataBase: new URL('https://sanskar-portfolio-ashy.vercel.app'),
   title: 'Sanskar Phougat — Software Engineer',
   description:
-    'Software engineer building secure, tested and deployed backend systems. Final-year B.Tech ECE at JIIT Noida.',
+    'Software engineer building secure, tested and deployed backend systems, from FastAPI and PostgreSQL to grounded LLM features. Claude Certified Developer. Final-year B.Tech ECE at JIIT Noida.',
   openGraph: {
     title: 'Sanskar Phougat — Software Engineer',
     description:
-      'Software engineer building secure, tested and deployed backend systems. Final-year B.Tech ECE at JIIT Noida.',
+      'Software engineer building secure, tested and deployed backend systems, from FastAPI and PostgreSQL to grounded LLM features. Claude Certified Developer. Final-year B.Tech ECE at JIIT Noida.',
     images: [{ url: '/avatar.png' }],
   },
   twitter: {

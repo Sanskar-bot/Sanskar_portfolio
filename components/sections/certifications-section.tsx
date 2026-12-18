@@ -28,6 +28,16 @@ export function CertificationsSection() {
                     {cert.detail}
                   </p>
                 )}
+                {cert.link && (
+                  <a
+                    href={cert.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-auto inline-flex items-center gap-1 pt-4 text-sm font-semibold text-brand/90 transition-opacity hover:opacity-75"
+                  >
+                    Verify ↗
+                  </a>
+                )}
               </div>
             </Reveal>
           ))}
