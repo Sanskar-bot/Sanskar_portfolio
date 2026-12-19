@@ -186,7 +186,7 @@ function ProjectIndex({ projects: rows, startAt }: { projects: Project[]; startA
                     />
                   </span>
                 </summary>
-                <div className="grid gap-6 pb-8 md:grid-cols-12 md:gap-6">
+                <div className="grid gap-6 pb-8 md:grid-cols-12 md:gap-6 details-reveal">
                   <div className="md:col-span-6 md:col-start-2">
                     <p className="text-pretty text-[15px] leading-relaxed text-paper-dim">{project.description}</p>
                     <p className="mt-4 font-mono text-xs text-paper-faint">

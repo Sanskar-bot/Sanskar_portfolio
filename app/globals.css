@@ -114,6 +114,9 @@
   }
   .tick-row:hover::before, .tick-row:focus-within::before { width: 100%; }
 
+  /* Interaction pattern 4 — an opened index row settles into place */
+  details[open] > .details-reveal { animation: details-reveal var(--dur-state) var(--ease-out); }
+
   /* Buttons */
   .btn {
     @apply inline-flex h-11 items-center gap-2 rounded-md px-4 text-sm font-medium;
@@ -152,7 +155,14 @@
   animation: hero-float-x var(--float-x-dur, 8s) ease-in-out var(--float-x-delay, 0s) infinite alternate;
 }
 
+/* ── Project index: an opened <details> row fades/slides its content in ── */
+@keyframes details-reveal {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-float-y, .hero-float-x { animation: none; }
   .link-draw, .nudge, .tick-row::before, .btn { transition: none; }
+  details[open] > .details-reveal { animation: none; }
 }
