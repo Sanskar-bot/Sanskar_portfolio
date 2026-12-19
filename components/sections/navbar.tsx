@@ -137,7 +137,7 @@ export function Navbar() {
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub (opens in a new tab)"
-            className="flex h-9 w-9 items-center justify-center rounded-md text-paper-faint transition-colors hover:text-paper"
+            className="flex h-9 w-9 items-center justify-center rounded-md text-paper-faint transition-[color,border-color,transform] active:translate-y-px hover:text-paper"
           >
             <Github className="h-4 w-4" />
           </a>
@@ -146,14 +146,14 @@ export function Navbar() {
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn (opens in a new tab)"
-            className="flex h-9 w-9 items-center justify-center rounded-md text-paper-faint transition-colors hover:text-paper"
+            className="flex h-9 w-9 items-center justify-center rounded-md text-paper-faint transition-[color,border-color,transform] active:translate-y-px hover:text-paper"
           >
             <Linkedin className="h-4 w-4" />
           </a>
           <a
             href={profile.links.resume}
             download={profile.resumeFilename}
-            className="group ml-2 inline-flex h-9 items-center gap-1.5 rounded-md border border-rule-strong px-3.5 text-xs font-medium text-paper transition-colors hover:border-signal hover:text-signal"
+            className="group ml-2 inline-flex h-9 items-center gap-1.5 rounded-md border border-rule-strong px-3.5 text-xs font-medium text-paper transition-[color,border-color,transform] active:translate-y-px hover:border-signal hover:text-signal"
           >
             Resume
             <ArrowDown aria-hidden className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-y-0.5" />
@@ -164,7 +164,7 @@ export function Navbar() {
           ref={menuButton}
           type="button"
           onClick={() => setOpen((v) => !v)}
-          className="flex h-10 w-10 items-center justify-center rounded-md text-paper lg:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-md text-paper transition-[color,border-color,transform] active:translate-y-px lg:hidden"
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
           aria-controls="mobile-menu"
