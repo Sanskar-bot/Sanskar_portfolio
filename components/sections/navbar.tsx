@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
 import { Github, Linkedin, Menu, X, ArrowDown } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { profile } from '@/lib/portfolio-data';
@@ -173,36 +173,51 @@ export function Navbar() {
         </button>
       </nav>
 
-      {open && (
-        <div id="mobile-menu" className="border-t border-rule px-5 pb-8 pt-2 lg:hidden">
-          <ul>
-            {navItems.map((item) => (
-              <li key={item.id} className="border-b border-rule">
-                <a
-                  href={`#${item.id}`}
-                  onClick={() => setOpen(false)}
-                  className="flex items-baseline gap-3 py-4 text-2xl font-bold tracking-[-0.02em] text-paper"
+      <AnimatePresence initial={false}>
+        {open && (
+          <motion.div
+            id="mobile-menu"
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: dur.state, ease }}
+            className="border-t border-rule px-5 pb-8 pt-2 lg:hidden"
+          >
+            <ul>
+              {navItems.map((item, i) => (
+                <motion.li
+                  key={item.id}
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: dur.micro, ease, delay: i * 0.03 }}
+                  className="border-b border-rule"
                 >
-                  <span className="font-mono text-xs font-normal text-signal">{item.no}</span>
-                  {item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-6 flex items-center gap-3">
-            <a href={profile.links.resume} download={profile.resumeFilename} onClick={() => setOpen(false)} className="btn btn-signal flex-1 justify-center">
-              Download resume
-              <ArrowDown aria-hidden className="h-4 w-4" />
-            </a>
-            <a href={profile.links.github} target="_blank" rel="noreferrer" aria-label="GitHub (opens in a new tab)" className="btn btn-line w-11 justify-center px-0">
-              <Github className="h-4 w-4" />
-            </a>
-            <a href={profile.links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn (opens in a new tab)" className="btn btn-line w-11 justify-center px-0">
-              <Linkedin className="h-4 w-4" />
-            </a>
-          </div>
-        </div>
-      )}
+                  <a
+                    href={`#${item.id}`}
+                    onClick={() => setOpen(false)}
+                    className="flex items-baseline gap-3 py-4 text-2xl font-bold tracking-[-0.02em] text-paper"
+                  >
+                    <span className="font-mono text-xs font-normal text-signal">{item.no}</span>
+                    {item.label}
+                  </a>
+                </motion.li>
+              ))}
+            </ul>
+            <div className="mt-6 flex items-center gap-3">
+              <a href={profile.links.resume} download={profile.resumeFilename} onClick={() => setOpen(false)} className="btn btn-signal flex-1 justify-center">
+                Download resume
+                <ArrowDown aria-hidden className="h-4 w-4" />
+              </a>
+              <a href={profile.links.github} target="_blank" rel="noreferrer" aria-label="GitHub (opens in a new tab)" className="btn btn-line w-11 justify-center px-0">
+                <Github className="h-4 w-4" />
+              </a>
+              <a href={profile.links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn (opens in a new tab)" className="btn btn-line w-11 justify-center px-0">
+                <Linkedin className="h-4 w-4" />
+              </a>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </header>
   );
 }
