@@ -1,9 +1,11 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUp, ArrowUpRight, Check, Copy } from 'lucide-react';
 import { profile } from '@/lib/portfolio-data';
 import { Reveal } from '@/components/sections/reveal';
+import { dur, ease } from '@/lib/motion';
 
 const elsewhere = [
   { label: 'GitHub', handle: 'github.com/Sanskar-bot', href: profile.links.github },
@@ -125,12 +127,33 @@ function EmailBlock() {
           <span className="sr-only">(opens in a new tab)</span>
         </a>
         <button type="button" onClick={copy} className="btn btn-line min-w-[9.5rem] justify-center">
-          {copied ? (
-            <Check aria-hidden className="h-4 w-4 text-signal" />
-          ) : (
-            <Copy aria-hidden className="h-4 w-4" />
-          )}
-          {copied ? 'Copied' : failed ? 'Copy blocked' : 'Copy address'}
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.span
+              key={copied ? 'check' : 'copy'}
+              initial={{ opacity: 0, scale: 0.6 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.6 }}
+              transition={{ duration: dur.micro, ease }}
+              className="inline-flex"
+            >
+              {copied ? (
+                <Check aria-hidden className="h-4 w-4 text-signal" />
+              ) : (
+                <Copy aria-hidden className="h-4 w-4" />
+              )}
+            </motion.span>
+          </AnimatePresence>
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.span
+              key={copied ? 'copied' : failed ? 'blocked' : 'copy'}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: dur.micro, ease }}
+            >
+              {copied ? 'Copied' : failed ? 'Copy blocked' : 'Copy address'}
+            </motion.span>
+          </AnimatePresence>
         </button>
       </div>
       <p aria-live="polite" className="sr-only">
