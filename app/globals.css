@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ──────────────────────────────────────────────────────────────────────────
+   Design tokens — "case files"
+   One warm ink background, one accent, hairline rules instead of card stacks.
+   ────────────────────────────────────────────────────────────────────────── */
+@layer base {
+  :root {
+    /* shadcn variables (kept for components/ui) — mapped to the palette below */
+    --background: 30 6% 3%;
+    --foreground: 40 12% 92%;
+    --card: 30 5% 6%;
+    --card-foreground: 40 12% 92%;
+    --popover: 30 5% 6%;
+    --popover-foreground: 40 12% 92%;
+    --primary: 40 12% 92%;
+    --primary-foreground: 30 6% 3%;
+    --secondary: 30 4% 10%;
+    --secondary-foreground: 40 12% 92%;
+    --muted: 30 4% 10%;
+    --muted-foreground: 40 4% 56%;
+    --accent: 30 4% 12%;
+    --accent-foreground: 40 12% 92%;
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 8% 92% / 0.09;
+    --input: 40 8% 92% / 0.12;
+    --ring: 26 100% 55%;
+    --radius: 0.375rem;
+
+    /* Palette */
+    --ink: #080808;          /* page */
+    --ink-raised: #0e0d0c;   /* the rare raised surface */
+    --paper: #ecebe7;        /* primary text (warm white) */
+    --paper-dim: #a9a6a0;    /* body text */
+    --paper-faint: #6f6c67;  /* metadata */
+    --rule: rgba(236, 235, 231, 0.09);
+    --rule-strong: rgba(236, 235, 231, 0.18);
+    --signal: #ff7a18;       /* the only accent */
+
+    /* Motion */
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --dur-micro: 160ms;
+    --dur-state: 280ms;
+  }
+}
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  [id] { scroll-margin-top: 72px; }
+  * { @apply border-border; }
+  html { color-scheme: dark; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-color: var(--ink);
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11', 'ss01';
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--signal); color: #120800; }
+
+  /* One focus style everywhere: a clear orange ring, keyboard only */
+  :focus { outline: none; }
+  :focus-visible {
+    outline: 2px solid var(--signal);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Thin, quiet scrollbar */
+  html { scrollbar-width: thin; scrollbar-color: #2a2826 var(--ink); }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--ink); }
+  ::-webkit-scrollbar-thumb { background: #2a2826; border: 3px solid var(--ink); border-radius: 10px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3d3a37; }
+}
+
+@layer components {
+  /* Page container: one measure for every section */
+  .frame { @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-12; }
+
+  /* Metadata label: the "spec sheet" voice */
+  .meta { @apply font-mono text-[11px] uppercase tracking-[0.14em]; color: var(--paper-faint); }
+
+  /* Interaction pattern 1 — text links draw their underline from the left */
+  .link-draw {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size var(--dur-state) var(--ease-out), color var(--dur-micro) linear;
+    padding-bottom: 2px;
+  }
+  .link-draw:hover, .link-draw:focus-visible { background-size: 100% 1px; }
+
+  /* Interaction pattern 2 — arrows nudge toward where they lead */
+  .nudge { transition: transform var(--dur-state) var(--ease-out); }
+  .group:hover .nudge, .group:focus-visible .nudge { transform: translate(2px, -2px); }
+
+  /* Interaction pattern 3 — ledger rows grow an accent tick on hover */
+  .tick-row { position: relative; }
+  .tick-row::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: -1px;
+    height: 1px;
+    width: 0;
+    background: var(--signal);
+    transition: width 420ms var(--ease-out);
+  }
+  .tick-row:hover::before, .tick-row:focus-within::before { width: 100%; }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex h-11 items-center gap-2 rounded-md px-4 text-sm font-medium;
+    transition: background-color var(--dur-micro) linear, color var(--dur-micro) linear,
+      border-color var(--dur-micro) linear, transform var(--dur-micro) var(--ease-out);
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-signal { background: var(--signal); color: #120800; }
+  .btn-signal:hover { background: #ff8c3a; }
+  .btn-line { border: 1px solid var(--rule-strong); color: var(--paper); }
+  .btn-line:hover { border-color: var(--paper-dim); }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+/* ── Hero: idle "floating" motion ──────────────────────────────────────────
+   Two nested layers per element, different durations => organic drift.
+   Amplitudes are kept smaller than the line gap so lines never collide. */
+@keyframes hero-float-y {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(0, var(--float-y, -6px), 0); }
+}
+@keyframes hero-float-x {
+  from { transform: translate3d(0, 0, 0) rotate(0deg); }
+  to   { transform: translate3d(var(--float-x, 3px), 0, 0) rotate(var(--float-r, 0deg)); }
+}
+.hero-float-y {
+  animation: hero-float-y var(--float-y-dur, 6s) ease-in-out var(--float-y-delay, 0s) infinite alternate;
+}
+.hero-float-x {
+  animation: hero-float-x var(--float-x-dur, 8s) ease-in-out var(--float-x-delay, 0s) infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-float-y, .hero-float-x { animation: none; }
+  .link-draw, .nudge, .tick-row::before, .btn { transition: none; }
+}

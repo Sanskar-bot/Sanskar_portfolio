@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sanskar Phougat - Resume</title>
+<style>
+@page { size: A4; margin: 0.9cm 1.15cm 0.6cm 1.15cm; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Times New Roman", Times, serif; font-size: 10pt; line-height: 1.16; color: #000; }
+.c { text-align: center; }
+h1 { font-size: 20.5pt; margin: 0 0 3px; font-weight: bold; letter-spacing: 0; }
+.sub { margin-bottom: 3px; }
+h2 { font-size: 12pt; font-weight: bold; margin: 7px 0 3px; padding-bottom: 1px; border-bottom: 0.6pt solid #000; }
+.row { display: flex; justify-content: space-between; align-items: baseline; }
+.row b { font-weight: bold; }
+.d { font-style: italic; white-space: nowrap; padding-left: 8px; }
+.i { font-style: italic; }
+.b { display: flex; margin: 0.8px 0 0 3px; }
+.b .m { width: 10px; flex: none; }
+.b .t { flex: 1; }
+.p { margin-top: 3px; }
+.sk div { margin: 1.6px 0 0 3px; }
+</style></head><body>
+<div class="c">
+<h1>SANSKAR PHOUGAT</h1>
+<div class="sub">Software Engineer &middot; Backend, Security &amp; AI &middot; Python, FastAPI, PostgreSQL</div>
+<div><span style="white-space:nowrap">+91 90841 21000</span> | <span style="white-space:nowrap">sanskarphougat34@gmail.com</span> | <span style="white-space:nowrap">linkedin.com/in/sanskar-phougat</span> | <span style="white-space:nowrap">github.com/Sanskar-bot</span> | <span style="white-space:nowrap">sanskar-portfolio-ashy.vercel.app</span> | <span style="white-space:nowrap">Noida, India</span></div>
+</div>
+
+<h2>EDUCATION</h2>
+<div class="row"><b>Bachelor of Technology, Electronics and Communication Engineering</b><span class="d">Aug 2023 &ndash; Expected Jun 2027</span></div>
+<div>Jaypee Institute of Information Technology (JIIT), Noida</div>
+<div>Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, Operating Systems, DBMS, Computer Networks</div>
+
+<h2>PROJECTS</h2>
+<div class="i">Independent projects owned end to end, from design to deployment; sole developer unless noted</div>
+
+<div class="p row"><b>Gatepass: Event Ticket Booking System</b><span class="d">Dec 2026</span></div>
+<div class="i">github.com/Sanskar-bot/gatepass | Live: gatepass-three-pi.vercel.app | Python, FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, pytest, Vitest</div>
+<div class="b"><span class="m">&bull;</span><span class="t">Fixed an overselling race found by a test that fired 20 simultaneous bookings at a 5-seat event and sold up to 11 tickets, by replacing read-check-write with one conditional UPDATE; the same pattern stops double cancels.</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Designed a layered architecture (framework-free domain, services behind ports, SQLAlchemy repositories) and JWT auth that reloads the user on every request, so a demoted admin loses access at once.</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Directed AI coding agents (Claude) under written test-first (TDD) kata rules; the suite reached 149 pytest tests at 99% coverage plus 39 Vitest tests, run in GitHub Actions CI on every push; deployed live on Vercel, Render and Neon.</span></div>
+
+<div class="p row"><b>MedVault: Zero-Trust Medical Data Platform (1 contributor: IPFS storage)</b><span class="d">2025 &ndash; 2026</span></div>
+<div class="i">github.com/Sanskar-bot/medical-data-decentralisation | Python, Flask, PostgreSQL, Faster-Whisper, Ollama, Docker, AWS EC2, GitHub Actions</div>
+<div class="b"><span class="m">&bull;</span><span class="t">Fixed 25 security issues found in a review, including an IDOR flaw, and wrote 200+ pytest tests so the fixes stay fixed; client-side RSA-4096 + AES-256-GCM means the server stores only ciphertext.</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Cut query latency 42% by reading query plans, adding indexes and connection pooling; deployed on AWS EC2 with Docker and GitHub Actions CI/CD.</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Built Hindi/English voice dictation: Faster-Whisper transcribes, a local LLM (temperature 0, JSON-only) extracts diagnosis and medicines, and a grounding check drops any value not found in the transcript.</span></div>
+
+<div class="p row"><b>PassGuard: Offline Password-Strength Extension</b><span class="d">2026</span></div>
+<div class="i">github.com/Sanskar-bot/PassGuard | Live: passguard-two.vercel.app | JavaScript, Manifest V3, Web Workers</div>
+<div class="b"><span class="m">&bull;</span><span class="t">Built offline strength analysis (entropy, trie-based wordlist search with leet-speak normalization, attack engine in a Web Worker) and a k-anonymity breach check so only a hash prefix leaves the device.</span></div>
+
+<div class="p row"><b>PhishingCheck4U: Email Phishing Risk-Scoring API</b><span class="d">2025</span></div>
+<div class="i">github.com/Sanskar-bot/PhishingCheck4U | Python, FastAPI, SQL</div>
+<div class="b"><span class="m">&bull;</span><span class="t">Reached about 90% accuracy on 500 samples and cut false positives 23% by tuning a 15-rule scoring engine (SPF, DKIM, DMARC, spoofed names, risky attachments) with WHOIS, AbuseIPDB and VirusTotal lookups.</span></div>
+
+<h2>PROFESSIONAL EXPERIENCE</h2>
+<div class="row"><b>Research Intern, CyberPeace Foundation, New Delhi</b><span class="d">May 2026 &ndash; Jul 2026</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Shipped two tools end to end: PassGuard (password-strength extension) and Clarifact, an AI fact-checking extension whose LLM verdicts (AWS Bedrock) were tuned across 1,000+ test cases.</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Built the E2E Encryption Attack Lab, a man-in-the-middle demo using mitmproxy, Wireshark and Burp Suite that shows why encryption without key verification fails.</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Wrote research on the 2022 AIIMS Delhi ransomware attack and network protocols for non-technical readers.</span></div>
+
+<h2>TECHNICAL SKILLS</h2>
+<div class="sk">
+<div><b>Languages:</b> Python, SQL, TypeScript, JavaScript, Java, C, C++</div>
+<div><b>Backend &amp; Web:</b> REST API design, FastAPI, Flask, SQLAlchemy, Node.js, Express, PostgreSQL, React, pytest, Vitest</div>
+<div><b>DevOps &amp; Cloud:</b> Docker, AWS EC2, GitHub Actions (CI/CD), Vercel, Render, TLS, Git</div>
+<div><b>Security:</b> OWASP Top 10, access control, AES-GCM, RSA, Argon2id, SPF/DKIM/DMARC, Burp Suite, Wireshark</div>
+<div><b>AI &amp; Claude Platform:</b> Prompt engineering, structured JSON output, grounding checks, AWS Bedrock, Ollama, Faster-Whisper, Claude API, Model Context Protocol (MCP), Claude Code</div>
+</div>
+
+<h2>LEADERSHIP &amp; ACHIEVEMENTS</h2>
+<div class="row"><b>Technical Head, AI Tronics Society, JIIT Noida</b><span class="d">Aug 2023 &ndash; Present</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Teach Python, Git and DSA workshops to 100+ students; ran a 2-day Applied Cryptography workshop for 40+; mentor 8+ projects.</span></div>
+<div class="row"><b>Treasurer, MCR (Microcontroller Based Systems &amp; Robotics Hub), JIIT Noida</b><span class="d">Jun 2025 &ndash; May 2026</span></div>
+<div class="b"><span class="m">&bull;</span><span class="t">Earlier Technical Volunteer at MCR (Jul 2024 &ndash; Jun 2025).</span></div>
+<div class="sk">
+<div><b>Certifications:</b> Claude Certified Developer - Foundations (CCDV-F), Anthropic, Dec 2026; Google Cybersecurity Certificate; AWS Cloud Practitioner Essentials; Salesforce Trailhead Hiker</div>
+<div><b>Achievements:</b> Top 15% globally on TryHackMe (40+ labs); 107 LeetCode problems solved; active on Codeforces; merged PR to SigmaHQ/sigma</div>
+</div>
+</body></html>

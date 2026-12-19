@@ -1,0 +1,79 @@
+# Sanskar Phougat | Portfolio
+
+Personal portfolio website for Sanskar Phougat, a Software Engineer specializing in backend systems, full-stack development, and secure architecture. The site features an interactive hero section with floating code lines and an animated handwriting signature, project showcases with custom glide carousels, experience timeline, interactive tech stack showcase, leadership and open-source highlights, and downloadable resume integration.
+
+## Live Demo
+https://TODO-add-vercel-url.vercel.app
+
+## Tech Stack
+- **Framework:** Next.js 13.5 (App Router)
+- **Language:** TypeScript
+- **UI & Styling:** React 18, Tailwind CSS, shadcn/ui (Radix UI primitives)
+- **Motion & Interactions:** Framer Motion, Embla Carousel
+- **Icons:** Lucide React
+
+## Features
+- **Hero Section:** Big typography headline, interactive portrait profile popup, organic levitation code watermark, and pen-stroke animated handwriting signature.
+- **Featured Projects:** Carousel with active-card elevation, glide scrolling, and live demo / GitHub links.
+- **Tech Stack:** Interactive horizontal swipe carousel of languages, frameworks, databases, and DevOps tools.
+- **Experience & Journey:** Clean timeline representation of internships, education, and technical leadership.
+- **Certifications & Open Source:** Showcase of cybersecurity achievements, TryHackMe rankings, and open-source contributions.
+- **Direct Contact & Resume:** One-click direct Gmail compose integration and one-click PDF resume download across desktop and mobile menus.
+- **Accessibility & Performance:** Reduced motion support via CSS media queries, zero hydration mismatches, and GPU-accelerated transforms.
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18.18+
+- npm
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Sanskar-bot/Sanskar_portfolio.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd Sanskar_portfolio
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Available Scripts
+
+| Script | Command | Description |
+|---|---|---|
+| `dev` | `next dev` | Starts the development server at `http://localhost:3000` |
+| `build` | `next build` | Creates an optimized production build |
+| `start` | `next start` | Starts the production server |
+| `lint` | `next lint` | Runs Next.js ESLint checks |
+| `typecheck` | `tsc --noEmit` | Runs TypeScript compiler checks |
+
+## Environment Variables
+None required.
+
+## Project Structure
+```text
+.
+├── app/                  # Next.js App Router (layout, page, globals, icon)
+├── components/           # UI components and page sections
+│   ├── sections/         # Feature sections (hero, work, tech-stack, etc.)
+│   └── ui/               # shadcn/ui reusable components
+├── hooks/                # Custom React hooks
+├── lib/                  # Portfolio data, motion helpers, utility functions
+└── public/               # Static assets (images, signature media, resume PDF)
+```
+
+## Deployment
+Deployed on Vercel. Every push to `main` triggers an automatic production deployment.
+
+## License & Contact
+- License: TODO
+- GitHub: [https://github.com/Sanskar-bot](https://github.com/Sanskar-bot)
