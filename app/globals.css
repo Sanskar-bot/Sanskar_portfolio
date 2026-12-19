@@ -165,5 +165,5 @@
   .hero-float-y, .hero-float-x { animation: none; }
   .link-draw, .nudge, .tick-row::before, .btn { transition: none; }
   details[open] > .details-reveal { animation: none; }
-  .active\:translate-y-px:active { transform: none; }
+  .active\:translate-y-px.active\:translate-y-px:active { transform: none; }
 }
